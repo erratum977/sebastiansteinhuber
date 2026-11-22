@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sebastian Steinhuber &ndash; Versicherungsmakler in Berlin</title>
+    <title>Sebastian Steinhuber, Versicherungsmakler in Berlin</title>
     <meta name="description" content="Sebastian Steinhuber, Versicherungsmakler in Berlin. Ich berate Gr&uuml;nder, Selbstst&auml;ndige und kleine Unternehmen. Kostenloses Erstgespr&auml;ch, 20 Minuten.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://sebastiansteinhuber.de/">
-    <meta property="og:title" content="Sebastian Steinhuber &ndash; Versicherungsmakler in Berlin">
+    <meta property="og:title" content="Sebastian Steinhuber, Versicherungsmakler in Berlin">
     <meta property="og:description" content="Ich berate Gr&uuml;nder, Selbstst&auml;ndige und kleine Unternehmen in Berlin. Kostenloses Erstgespr&auml;ch, 20 Minuten.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://sebastiansteinhuber.de/">
@@ -20,14 +20,16 @@
     {
         "@context": "https://schema.org",
         "@type": "Person",
+        "@id": "https://einfachnurversicherungen.de/#person/sebastian-steinhuber",
         "name": "Sebastian Steinhuber",
         "jobTitle": "Versicherungsmakler",
-        "url": "https://sebastiansteinhuber.de",
+        "url": "https://sebastiansteinhuber.de/",
         "image": "https://sebastiansteinhuber.de/assets/sebastian-portrait.jpg",
         "telephone": "+49 30 46067572",
         "email": "sebastian@einfachnurversicherungen.de",
         "worksFor": {
             "@type": "InsuranceAgency",
+            "@id": "https://einfachnurversicherungen.de/#organization",
             "name": "ENV Versicherungsmakler",
             "url": "https://einfachnurversicherungen.de"
         },
@@ -39,9 +41,9 @@
             "addressCountry": "DE"
         },
         "sameAs": [
+            "https://einfachnurversicherungen.de/",
             "https://einfachnurversicherungen.de/einfach-nur-versicherungen-env-versicherungsmakler/",
-            "https://www.linkedin.com/in/sebastiansteinhuber/",
-            "https://www.google.com/maps/place/ENV+Versicherungsmakler"
+            "https://www.linkedin.com/in/sebastiansteinhuber/"
         ]
     }
     </script>
@@ -367,6 +369,9 @@
         }
         .venture-link svg { width: 16px; height: 16px; transition: transform var(--t); }
         .venture:hover .venture-link svg { transform: translate(3px, -3px); }
+        .venture h3 a { color: inherit; text-decoration: none; }
+        .venture h3 a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+        .venture:focus-within { outline: 2px solid var(--blue); outline-offset: 3px; }
 
         /* Über mich */
         .about { background: var(--navy); color: var(--white); position: relative; }
@@ -591,7 +596,7 @@
             <div class="section-head">
                 <span class="eyebrow">Projekte</span>
                 <h2>Woran ich arbeite.</h2>
-                <p>Ein Maklerunternehmen und eine Anlaufstelle f&uuml;r Gr&uuml;nder. Beides mit demselben Anspruch: klare Sprache, nachvollziehbare Empfehlungen.</p>
+                <p>Ein Maklerunternehmen, eine Anlaufstelle f&uuml;r Gr&uuml;nder und zwei Tarifvergleiche. Alle mit demselben Anspruch: klare Sprache, nachvollziehbare Empfehlungen.</p>
             </div>
             <div class="venture-grid">
                 <a href="https://einfachnurversicherungen.de" target="_blank" rel="noopener" class="venture">
@@ -610,6 +615,22 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                     </span>
                 </a>
+                <div class="venture">
+                    <div class="venture-tag">IT-Haftpflicht</div>
+                    <h3><a href="https://it-haftpflichtcheck.de/" target="_blank" rel="noopener">IT-Haftpflichtcheck</a></h3>
+                    <p>Sechs IT-Haftpflicht-Tarife f&uuml;r IT-Freelancer und IT-Dienstleister, Leistung f&uuml;r Leistung mit Fundstelle im Bedingungswerk verglichen.</p>
+                    <span class="venture-link" aria-hidden="true">it-haftpflichtcheck.de
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                    </span>
+                </div>
+                <div class="venture">
+                    <div class="venture-tag">Cyberversicherung</div>
+                    <h3><a href="https://cyber-versicherungs-check.de/" target="_blank" rel="noopener">Cyber-Versicherungs-Check</a></h3>
+                    <p>Sechs Cyber-Tarife f&uuml;r Unternehmen mit Fundstelle im Bedingungswerk: was sie zahlen, welche IT-Sicherheit Versicherer verlangen und was den Beitrag bestimmt.</p>
+                    <span class="venture-link" aria-hidden="true">cyber-versicherungs-check.de
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                    </span>
+                </div>
             </div>
         </div>
     </section>
