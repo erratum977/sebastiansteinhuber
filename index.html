@@ -787,7 +787,7 @@
             <div class="cal-card" id="cal-card">
                 <div class="cal-card-head">
                     <div><strong>Kennenlernen</strong> &middot; 20 Minuten &middot; kostenlos</div>
-                    <a href="https://cal.com/sebastian-steinhuber/kennenlernen" target="_blank" rel="noopener">In neuem Tab &ouml;ffnen</a>
+                    <a href="https://cal.com/sebastian-steinhuber/kennenlernen?utm_source=sebastiansteinhuber.de&amp;utm_medium=personenseite" target="_blank" rel="noopener">In neuem Tab &ouml;ffnen</a>
                 </div>
                 <div class="cal-placeholder">
                     <div class="cal-placeholder-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg></div>
@@ -858,7 +858,7 @@
             Cal("inline", {
                 elementOrSelector: "#cal-inline",
                 calLink: CAL_LINK,
-                config: { layout: "month_view", theme: "light" }
+                config: { layout: "month_view", theme: "light", utm_source: "sebastiansteinhuber.de", utm_medium: "personenseite" }
             });
             Cal("ui", { theme: "light", styles: { branding: { brandColor: "#0B1F3A" } }, hideEventTypeDetails: false, layout: "month_view" });
             Cal("on", { action: "linkReady", callback: function () { card.classList.add("cal-ready"); } });
