@@ -478,6 +478,10 @@
         .cal-inline { flex: 1; min-height: 640px; display: none; }
         .cal-card.is-loaded .cal-placeholder { display: none; }
         .cal-card.is-loaded .cal-inline { display: block; }
+        .cal-inline { position: relative; }
+        .cal-card.is-loaded:not(.cal-ready) .cal-inline::before { content: ""; position: absolute; top: 120px; left: 50%; width: 36px; height: 36px; margin-left: -18px; border: 3px solid #E1DDD0; border-top-color: #0B1F3A; border-radius: 50%; animation: cal-spin .8s linear infinite; z-index: 0; }
+        .cal-card.is-loaded:not(.cal-ready) .cal-inline iframe { opacity: 0; }
+        @keyframes cal-spin { to { transform: rotate(360deg); } }
 
         /* Kontakt */
         .contact-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -856,7 +860,9 @@
                 calLink: CAL_LINK,
                 config: { layout: "month_view", theme: "light" }
             });
-            Cal("ui", { theme: "light", styles: { branding: { brandColor: "#2e88d9" } }, hideEventTypeDetails: false, layout: "month_view" });
+            Cal("ui", { theme: "light", styles: { branding: { brandColor: "#0B1F3A" } }, hideEventTypeDetails: false, layout: "month_view" });
+            Cal("on", { action: "linkReady", callback: function () { card.classList.add("cal-ready"); } });
+            setTimeout(function () { card.classList.add("cal-ready"); }, 20000);
             card.classList.add("is-loaded");
         }
 
